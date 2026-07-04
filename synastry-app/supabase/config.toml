@@ -1,0 +1,27 @@
+project_id = "synastry"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+
+[studio]
+enabled = true
+port = 54323
+
+[functions.chart]
+verify_jwt = true
+
+[functions.synastry]
+verify_jwt = true
+
+[functions.daily]
+verify_jwt = true
+
+[functions.daily-push-dispatch]
+verify_jwt = false
+
+[functions.revenuecat-webhook]
+verify_jwt = false
